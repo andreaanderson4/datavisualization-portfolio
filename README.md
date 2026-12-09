@@ -11,7 +11,14 @@ Portfolio of Projects from a data visualization course. This will include projec
 **Client:** Southwest Office Solutions · **For:** VP of Merchandising **Decision:** Which subcategory should go on a margin-recovery plan?
 **Recommendation:** Tables should receive a margin-recovery plan.
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/mis304andreaanderson/viz/AdvancinginExcelandTableau_17894340646490/ExploratoryDash)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/mis304andreaanderson/viz/AdvancinginExcelandTableau_17894340646490/ExploratoryDash)
+
+### Stopping discounts at 15%  and above would avoid $89,035 in net-contribution losses.
+**Client:** Southwest Office Solutions · **For:** VP of Sales **Decision:** Which discount policy should change, and what is the
+change worth?
+**Recommendation:** No longer allow discounts above 15% on any products sold.
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/mis304andreaanderson/viz/AdvancinginExcelandTableau-Pt_2_17900458903480/AccountPortfolioDashboard)
 
 **Course Log**
 Initial E-Commerce Profitability Analysis, develop profitability dashboards for Southwest Office Solutions and conlcude which subcategory they should develop a recovery plan for, and if I were to redo this assignment I would do more exploration with the data in excel before moving to Tableau. [Link to dashboard](url)
