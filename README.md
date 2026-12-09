@@ -1,6 +1,17 @@
 # datavisualization-portfolio
 Portfolio of Projects from a data visualization course. This will include projects from Excel, PowerBI, Adobe Express, Tableau, and various AI sources.
+
 **About Me** My name is Andrea Anderson and I am currently a master of accounting student at the University of Arizona. I am planning to start my career in public accounting working in tax consulting. This is my landing page for work I have done to further my skills in data visualization and analysis.
+
+[LinkedIn Profile](https://www.linkedin.com/in/andreamaxanderson/) | [Tableau Public Profile](https://public.tableau.com/app/profile/mis304andreaanderson/vizzes)
+
+# Featured Work
+
+### Tables should go on the margin-recovery plan: they lose about $17K today versus about $26K profit with no discount.
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising **Decision:** Which subcategory should go on a margin-recovery plan?
+**Recommendation:** Tables should receive a margin-recovery plan.
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/mis304andreaanderson/viz/AdvancinginExcelandTableau_17894340646490/ExploratoryDash)
 
 **Course Log**
 Initial E-Commerce Profitability Analysis, develop profitability dashboards for Southwest Office Solutions and conlcude which subcategory they should develop a recovery plan for, and if I were to redo this assignment I would do more exploration with the data in excel before moving to Tableau. [Link to dashboard](url)
