@@ -39,8 +39,7 @@ what will it cost?.
 
 **Training and Credentials**
 
-[Introduction to Power BI
-](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Introduction%20to%20DAX%20in%20Power%20BI.png)
+[Introduction to Power BI](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/IntrotoPowerBICertificate.png)
 
 [Data Visualization in Power BI
 ](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Data%20Visualization%20in%20PowerBI.pdf)
