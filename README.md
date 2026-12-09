@@ -27,7 +27,16 @@ what will it cost?.
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/mis304andreaanderson/viz/CardPortfolioReviewContactlessReadiness_17924720014160/ExploratoryDash)
 
+**More Work**
+
+[IMDb Movie Data Analysis Tableau
+](https://public.tableau.com/app/profile/mis304andreaanderson/viz/DataPlusMovies2000-2023_17956458476090/DataMoviesIMDBDashboard)
+
+[Bear Down Bank Card Growth Analysis Tableau](https://public.tableau.com/app/profile/mis304andreaanderson/viz/CardGrowthAnalysis_17930657701470/ExploratoryDashboard)
+
+Southwest Office Solutions Card Growth Infographic
 **Course Log**
+
 Initial E-Commerce Profitability Analysis, develop profitability dashboards for Southwest Office Solutions and conlcude which subcategory they should develop a recovery plan for, and if I were to redo this assignment I would do more exploration with the data in excel before moving to Tableau. [Link to dashboard](url)
 
 Further Analysis into E-Commerce Profitability, what is one change Southwest Office Solutions can make to increase their profitability, and if I were to redo the assignment, I would have done more exploration in the initial dashboard. I would have taken more time with element and understand hoe each element effected the dashboard. [Link to dashboard](https://public.tableau.com/app/profile/mis304andreaanderson/viz/AdvancinginExcelandTableau-Pt_2_17900458903480/AppliedChart?publish=yes)
