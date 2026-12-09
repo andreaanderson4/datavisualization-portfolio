@@ -37,15 +37,17 @@ what will it cost?.
 [Southwest Office Solutions Card Growth Infographic
 ](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/adobe/anderson-data-storytelling.pdf)
 
-**Training and Credentials**
+# Training and Credentials
 
-[Introduction to Power BI](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/IntrotoPowerBICertificate.png)
+[### Power BI
+](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/powerbi)
 
-[Data Visualization in Power BI
-](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Data%20Visualization%20in%20PowerBI.pdf)
+[### Adobe
+](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/adobe)
 
-[Introduction to DAX in Power BI
-](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Introduction%20to%20DAX%20in%20Power%20BI.png)
+# AI Use
+
+
 **Course Log**
 
 Initial E-Commerce Profitability Analysis, develop profitability dashboards for Southwest Office Solutions and conlcude which subcategory they should develop a recovery plan for, and if I were to redo this assignment I would do more exploration with the data in excel before moving to Tableau. [Link to dashboard](url)
