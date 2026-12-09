@@ -45,6 +45,9 @@ what will it cost?.
 
 # AI Use
 
+I use AI as a tool to help make complex data simple. When there is a dataset with many variables and I am uncertain how they relate, I will have it run regressions on variables to see which ones have a relationship and then I begin my analysis. While AI helps with setting up my work, I have to interpret the relationships and put them into the context of the situation I am given.
+
+[Link to AI Folder](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/ai)
 
 **Course Log**
 
