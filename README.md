@@ -39,11 +39,9 @@ what will it cost?.
 
 # Training and Credentials
 
-[### Power BI
-](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/powerbi)
+### [Power BI](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/powerbi)
 
-[### Adobe
-](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/adobe)
+### [Adobe](https://github.com/andreaanderson4/datavisualization-portfolio/tree/main/adobe)
 
 # AI Use
 
