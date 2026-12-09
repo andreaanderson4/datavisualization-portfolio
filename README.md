@@ -34,7 +34,19 @@ what will it cost?.
 
 [Bear Down Bank Card Growth Analysis Tableau](https://public.tableau.com/app/profile/mis304andreaanderson/viz/CardGrowthAnalysis_17930657701470/ExploratoryDashboard)
 
-Southwest Office Solutions Card Growth Infographic
+[Southwest Office Solutions Card Growth Infographic
+](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/adobe/anderson-data-storytelling.pdf)
+
+**Training and Credentials**
+
+[Introduction to Power BI
+](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Introduction%20to%20DAX%20in%20Power%20BI.png)
+
+[Data Visualization in Power BI
+](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Data%20Visualization%20in%20PowerBI.pdf)
+
+[Introduction to DAX in Power BI
+](https://github.com/andreaanderson4/datavisualization-portfolio/blob/main/powerbi/Introduction%20to%20DAX%20in%20Power%20BI.png)
 **Course Log**
 
 Initial E-Commerce Profitability Analysis, develop profitability dashboards for Southwest Office Solutions and conlcude which subcategory they should develop a recovery plan for, and if I were to redo this assignment I would do more exploration with the data in excel before moving to Tableau. [Link to dashboard](url)
